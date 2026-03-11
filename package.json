@@ -1,0 +1,27 @@
+{
+  "name": "figma-to-react",
+  "version": "1.0.0",
+  "description": "Convert Figma designs to React components and push to GitHub",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "NODE_ENV=production node server/index.js",
+    "setup": "npm install && cd client && npm install"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "axios": "^1.7.0",
+    "simple-git": "^3.27.0",
+    "fs-extra": "^11.2.0",
+    "prettier": "^3.3.0",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
